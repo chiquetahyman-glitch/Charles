@@ -287,11 +287,12 @@ img.logocrest{width:76px;height:26px}
   <a class="btn fill sm hdrbuy" href="#book">Buy direct</a><button class="menu-btn burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sitemenu"><span class="burger-lines" aria-hidden="true"><i></i><i></i><i></i></span></button></div></header>
 
  <div class="hero mhero"><div class="wrap">
-  <div>
+  <div class="hero-copy">
    <img class="crest real" src="assets/site-crest-flourish-light.png" alt="Gold lion crest">
    <div class="eyebrow">Charles L. Beasley · Author of The Queens of Drapetomania</div>
-   <h1>Our history is alive. Let's make sure it's never lost.</h1>
-   <p class="lead">A teacher brought history to life for Charles L. Beasley, and it became a passion he wants to share. Today he feels our history is being lost, so he is bringing it back to the community through The Queens of Drapetomania, a fantasy adventure built on real history, his $1,500 scholarship essay contest, speaking engagements, and a monthly history newsletter.</p>
+   <h1>What happens if our Black history is lost to us?</h1>
+   <p class="lead">Most of us were never taught the full story in school, and a whole generation is growing up without knowing the courage and brilliance they come from. The Sankofa Connection exists to reconnect our community through our history, bringing it back to life so it's known, loved, and never lost.</p>
+   <p class="approve"><span class="ph">[For Charles to approve]</span></p>
    <div class="row"><a class="btn fill" href="#book">Buy direct</a><a class="btn out" href="#mission">Explore the Mission</a></div>
    <p class="small" style="margin-top:16px"><a class="textlink" href="#newsletter">Join the monthly history newsletter</a> &nbsp;·&nbsp; <a class="textlink" href="#">Also on Amazon</a></p>
   </div>
@@ -325,9 +326,8 @@ img.logocrest{width:76px;height:26px}
   <div class="center narrow mv2-mission">
    <div class="eyebrow">The mission</div>
    <div class="orn" aria-hidden="true"><b></b><i></i><b></b></div>
-   <h2 class="mission-big" style="margin-top:22px">To reconnect our community through our history, bringing it back to life so it's known, loved and never lost.</h2>
+   <h2 class="mission-big" style="margin-top:22px">We take our name from a word that tells us what to do.</h2>
    <p class="sankofa-note">Sankofa is an Akan word that means &lsquo;go back and get it.&rsquo; <span class="ph">[For Charles to approve]</span></p>
-   <p class="approve"><span class="ph">[New main mission, for Charles to approve]</span></p>
   </div>
   <div class="stats">
    <div class="center"><div class="eyebrow">Why it matters</div><h3 class="stats-head">Too much of our history isn't reaching the next generation.</h3></div>
@@ -1142,6 +1142,22 @@ section[id],.invitebar{scroll-margin-top:12px}
 .tone-modern .meet-thumb{border:0;border-radius:20px;box-shadow:0 12px 28px rgba(14,27,44,.18)}
 .tone-modern .invitebar{border-radius:22px;box-shadow:0 10px 28px rgba(14,27,44,.08)}
 .tone-modern .bookpaths .dot{color:#C99A00}
+</style>
+<style id="hero-opening">
+/* Question headline stays in the text column and wraps on whole words */
+.hero-copy{min-width:0;max-width:100%}
+.hero h1{max-width:100%;text-wrap:balance;overflow-wrap:normal;word-break:normal;hyphens:manual}
+.hero .lead{margin-bottom:0;overflow-wrap:break-word}
+.hero .approve{margin:14px 0 28px}
+.nav{position:relative;z-index:40}
+.hero.mhero{position:relative;z-index:1}
+.tone-lively .hero h1{line-height:1.18}
+@media(min-width:701px) and (max-width:900px){
+ .hero.mhero h1{font-size:clamp(28px,3.6vw,34px);line-height:1.16}
+}
+@media(max-width:700px){
+ .hero .row .btn{max-width:100%}
+}
 </style>
 
 </body>
