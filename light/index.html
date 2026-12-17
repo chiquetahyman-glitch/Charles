@@ -256,7 +256,7 @@ img.logocrest{width:76px;height:26px}
 @media(max-width:560px){img.logocrest{width:52px;height:18px}.logo{font-size:11.5px;gap:6px;letter-spacing:.02em}.menu-btn{flex:0 0 auto}}
 </style>
 </head>
-<body>
+<body class="tone-light">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="crest" viewBox="0 0 200 120" fill="currentColor">
  <!-- flourish wings -->
@@ -282,9 +282,9 @@ img.logocrest{width:76px;height:26px}
 </div>
 
 <main class="screen on" id="home">
- <header class="nav" id="sitenav"><div class="wrap"><a class="logo" href="#"><img class="logocrest" src="assets/site-crest-flourish-light.png" alt=""><span class="logotext"><span class="logoname">The Sankofa Connection</span><span class="logoby">with Charles L. Beasley</span><span class="logotag">How our history reconnects our community.</span></span></a>
-  <ul id="sitemenu"><li><a class="cur" href="#">The Mission</a></li><li><a href="#">The Book</a></li><li><a href="#">Meet the Queens</a></li><li><a href="#">The Real History</a></li><li><a href="#">Scholarship</a></li><li><a href="#events">Speaking &amp; Events</a></li><li><a href="#">About Charles</a></li><li class="menu-buy"><a class="btn fill" href="#">Buy direct</a></li></ul>
-  <a class="btn fill sm hdrbuy" href="#">Buy direct</a><button class="menu-btn burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sitemenu"><span class="burger-lines" aria-hidden="true"><i></i><i></i><i></i></span></button></div></header>
+ <header class="nav" id="sitenav"><div class="wrap"><a class="logo" href="#home"><img class="logocrest" src="assets/site-crest-flourish-light.png" alt=""><span class="logotext"><span class="logoname">The Sankofa Connection</span><span class="logoby">with Charles L. Beasley</span><span class="logotag">How our history reconnects our community.</span></span></a>
+  <ul id="sitemenu"><li><a class="cur" href="#mission">The Mission</a></li><li><a href="#book">The Book</a></li><li><a href="../queens/?from=light">Meet the Queens</a></li><li><a href="../history/?from=light">The Real History</a></li><li><a href="#scholarship">Scholarship</a></li><li><a href="#events">Speaking &amp; Events</a></li><li><a href="../about/?from=light">About Charles</a></li><li class="menu-buy"><a class="btn fill" href="#book">Buy direct</a></li></ul>
+  <a class="btn fill sm hdrbuy" href="#book">Buy direct</a><button class="menu-btn burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="sitemenu"><span class="burger-lines" aria-hidden="true"><i></i><i></i><i></i></span></button></div></header>
 
  <div class="hero mhero"><div class="wrap">
   <div>
@@ -292,8 +292,8 @@ img.logocrest{width:76px;height:26px}
    <div class="eyebrow">Charles L. Beasley · Author of The Queens of Drapetomania</div>
    <h1>Our history is alive. Let's make sure it's never lost.</h1>
    <p class="lead">A teacher brought history to life for Charles L. Beasley, and it became a passion he wants to share. Today he feels our history is being lost, so he is bringing it back to the community through The Queens of Drapetomania, a fantasy adventure built on real history, his $1,500 scholarship essay contest, speaking engagements, and a monthly history newsletter.</p>
-   <div class="row"><a class="btn fill" href="#">Buy direct</a><a class="btn out" href="#">Invite Charles to speak</a></div>
-   <p class="small" style="margin-top:16px"><a class="textlink" href="#">Join the monthly history newsletter</a> &nbsp;·&nbsp; <a class="textlink" href="#">Also on Amazon</a></p>
+   <div class="row"><a class="btn fill" href="#book">Buy direct</a><a class="btn out" href="#mission">Explore the Mission</a></div>
+   <p class="small" style="margin-top:16px"><a class="textlink" href="#newsletter">Join the monthly history newsletter</a> &nbsp;·&nbsp; <a class="textlink" href="#">Also on Amazon</a></p>
   </div>
   <div class="hero-visual">
    <div class="portrait-col">
@@ -314,22 +314,20 @@ img.logocrest{width:76px;height:26px}
  <section class="blk fit" id="fit"><div class="wrap">
   <div class="sec-head center"><div class="eyebrow">Where do you fit?</div><h2>Our history lives on through you</h2><p class="lead" style="margin-top:12px">However you come to our history, as a family, a classroom or a community, there is a place for you in keeping it alive.</p></div>
   <div class="fitgrid">
-   <div class="fitcard"><div class="fitnum">01</div><h3>Parents &amp; Grandparents</h3><p class="fitline">Put our history in your family's hands</p><p>So the stories you carry are never lost, and the children you love grow up proud of who they are.</p><div class="fitbtns"><a class="btn fill sm" href="#">Get the book</a></div></div>
-   <div class="fitcard"><div class="fitnum">02</div><h3>Teachers &amp; Schools</h3><p class="fitline">Bring history to life in your classroom, plus a $1,500 scholarship for your students</p><p>Give your students a story that makes history feel alive, the way one teacher once did for Charles.</p><div class="fitbtns"><a class="btn fill sm" href="#speaking">Invite Charles</a><a class="btn out sm" href="#">Scholarship</a></div></div>
+   <div class="fitcard"><div class="fitnum">01</div><h3>Parents &amp; Grandparents</h3><p class="fitline">Put our history in your family's hands</p><p>So the stories you carry are never lost, and the children you love grow up proud of who they are.</p><div class="fitbtns"><a class="btn fill sm" href="#book">Get the book</a></div></div>
+   <div class="fitcard"><div class="fitnum">02</div><h3>Teachers &amp; Schools</h3><p class="fitline">Bring history to life in your classroom, plus a $1,500 scholarship for your students</p><p>Give your students a story that makes history feel alive, the way one teacher once did for Charles.</p><div class="fitbtns"><a class="btn fill sm" href="../speaking/?from=light">Invite Charles</a><a class="btn out sm" href="../scholarship/?from=light">Scholarship</a></div></div>
    <div class="fitcard"><div class="fitnum">03</div><h3>Churches, Bookstores &amp; Community</h3><p class="fitline">Bring Charles and our history to your people</p><p>Bring Charles and our history to your community, and help keep it alive for the next generation.</p><div class="fitbtns"><a class="btn fill sm" href="#events">Book an event</a></div></div>
   </div>
   <p class="center approve"><span class="ph">[For Charles to approve]</span></p>
  </div></section>
 
  <section class="blk alt missionv2" id="mission"><div class="wrap">
-  <div class="center narrow mv2-why">
-   <div class="eyebrow">His why</div>
-   <h2>It started with a teacher who made history come alive.</h2>
-   <p class="why-text">A teacher brought history to life for Charles L. Beasley [teacher's name or subject, if Charles wants to share]. From that moment, history wasn't a list of dates. It was alive, and it became a passion he has carried ever since.</p>
-   <p class="why-text">Today, Charles feels we do not know our history, or that it is being lost within the Black community. That worries him, because when a people lose their history, they lose part of who they are. So he wants to share what that teacher gave him: history that feels alive, that families can hold on to, and that the next generation can be proud of.</p>
-   <p class="approve"><span class="ph">[For Charles to approve]</span></p>
+  <div class="center narrow mv2-mission">
+   <div class="eyebrow">The mission</div>
+   <h2 class="mission-big">To reconnect our community through our history, bringing it back to life so it's known, loved and never lost.</h2>
+   <p class="sankofa-note">Sankofa is an Akan word that means &lsquo;go back and get it.&rsquo; <span class="ph">[For Charles to approve]</span></p>
+   <p class="approve"><span class="ph">[New main mission, for Charles to approve]</span></p>
   </div>
-
   <div class="stats">
    <div class="center"><div class="eyebrow">Why it matters</div><h3 class="stats-head">Too much of our history isn't reaching the next generation.</h3></div>
    <div class="statgrid">
@@ -337,36 +335,8 @@ img.logocrest{width:76px;height:26px}
     <div class="stat"><div class="statnum">8%</div><p>of high school seniors surveyed could identify slavery as the central cause of the Civil War.</p><p class="src">Source: Southern Poverty Law Center, Teaching Hard History (2018)</p></div>
     <div class="stat"><div class="statnum">43%</div><p>of Black adults who know at least a little about U.S. Black history say they learned everything or most of what they know from family and friends.</p><p class="src">Source: Pew Research Center, survey of Black adults (2021)</p></div>
    </div>
-   <p class="center stats-close">That's why families, teachers and communities matter so much. Our history is passed on by the people who care enough to tell it.</p>
   </div>
-
-  <div class="center narrow mv2-mission">
-   <div class="eyebrow">The mission</div>
-   <h2 class="mission-big">To reconnect our community through our history, bringing it back to life so it's known, loved and never lost.</h2>
-   <p class="sankofa-note">Sankofa is an Akan word that means &lsquo;go back and get it.&rsquo; <span class="ph">[For Charles to approve]</span></p>
-   <p class="lead" style="margin-top:16px">Through a story readers can't put down, a scholarship that rewards young historians, visits that bring history into the room, and a monthly letter from history.</p>
-   <p class="approve"><span class="ph">[New main mission, for Charles to approve]</span></p>
-  </div>
-
-  <div class="hopes">
-   <div class="center"><div class="eyebrow">What he hopes to accomplish</div><h3 class="stats-head">What Charles hopes to see</h3></div>
-   <ul class="hopelist">
-    <li>Grandparents, parents and children reconnect around the stories that shaped us, sharing them, laughing over them, and passing them on with love. <span class="ph">[For Charles to approve]</span></li>
-    <li>Families and grandparents talk about our history at the dinner table and pass the stories on.</li>
-    <li>Teachers have a story that brings Black history to life in the classroom.</li>
-    <li>Scholarship winners dig deeper into our history and carry it forward.</li>
-    <li>Churches, bookstores, libraries and community groups become places where our history is shared and celebrated.</li>
-   </ul>
-   <p class="center approve"><span class="ph">[For Charles to approve]</span></p>
-  </div>
-
-  <div class="hooks">
-   <div class="hook"><h4>Teachers</h4><p>Give your students a story that makes history feel alive, the way one teacher once did for Charles.</p></div>
-   <div class="hook"><h4>Parents &amp; grandparents</h4><p>Put our history in your family's hands, so the stories you carry are never lost.</p></div>
-   <div class="hook"><h4>Churches, bookstores &amp; community groups</h4><p>Bring Charles and our history to your community, and help keep it alive for the next generation.</p></div>
-  </div>
-
-  <p class="center lead storyline">Three enslaved girls, crowned with the powers of weather, earthquake and the animal kingdom, lead the boldest rebellion America never saw coming. The Queens and their powers are imagined. The history around them is real.</p>
+  <p class="center mission-cta"><a class="textlink" href="../mission/?from=light">Read Charles's full story &amp; mission</a></p>
  </div></section>
 
  <section class="blk community" id="community"><div class="wrap">
@@ -401,77 +371,41 @@ img.logocrest{width:76px;height:26px}
    </ul>
   </div>
 
-  <div class="row center-row com-cta"><a class="btn fill" href="#speaking">Invite Charles to speak</a></div>
- </div></section>
-
- <section class="blk"><div class="wrap meet">
-  <div class="meet-photo"><img src="assets/charles-portrait.jpg" alt="Charles L. Beasley"></div>
-  <div>
-   <div class="eyebrow">Meet Charles</div>
-   <h2>Meet Charles L. Beasley</h2>
-   <p class="lead" style="margin:16px 0"><span class="ph">[2–3 sentence intro from Charles's bio, once he sends it]</span></p>
-   <p style="color:var(--mute);font-style:italic">Optional, from his "My Story": "Allow it to entertain, inspire, and educate you into a belief in yourself, your history, and your ancestors whose essence remain alive and well in you."</p>
-   <p style="margin-top:18px"><a class="textlink" href="#">Read more about Charles →</a></p>
-  </div>
- </div></section>
-
- <section class="blk alt"><div class="wrap">
-  <div class="sec-head center"><div class="eyebrow">The mission in action</div><h2>Four ways Charles brings our history to life</h2></div>
-  <div class="grid4">
-   <div class="card way"><div class="num">01</div><h3>The Book</h3><p>The Queens of Drapetomania: The Quest for the Crowns, Book 1 of 3. A fantasy adventure built on real history, made to be read aloud, shared and remembered.</p><a class="textlink" href="#">Explore the book ↓</a></div>
-   <div class="card way"><div class="num">02</div><h3>The Scholarship</h3><p>A $1,500 essay-contest scholarship that invites students to dig into Black history and write about it.</p><a class="textlink" href="#">Learn about the scholarship ↓</a></div>
-   <div class="card way"><div class="num">03</div><h3>Speaking &amp; Engagements</h3><p>Charles comes to schools, bookstores, churches, libraries and community gatherings, in person or virtual, to share the history face to face.</p><a class="textlink" href="#">Invite Charles ↓</a></div>
-   <div class="card way"><div class="num">04</div><h3>Monthly History Newsletter</h3><p>Each month, Charles shares a piece of history by email, so our stories keep finding their way to you.</p><a class="textlink" href="#">Sign up ↓</a></div>
-  </div>
- </div></section>
-
- <section class="blk darkband"><div class="wrap bookshow">
-  <div class="bookshow-cover"><div class="realcover"><img src="assets/book-cover-updated.jpg" alt="Book cover"></div><p class="panelcap"><span class="ph">[Confirm which panel shows which Queen]</span></p></div>
-  <div>
-   <div class="eyebrow">The Book · Book 1 of 3</div>
-   <h2>The Queens of Drapetomania: The Quest for the Crowns</h2>
-   <p style="margin-top:16px;color:var(--gold);font-weight:600">Charles's way of bringing history to people: a story readers can't put down, and history they won't forget.</p>
-   <h3 class="bookhead">In 1850s Maryland, the wish to be free had a name.</h3>
-   <p class="lead">Three enslaved girls are crowned with the powers of weather, earthquake and the animal kingdom, and lead the boldest rebellion America never saw coming. A fantasy adventure built on real history.</p>
-   <div class="row" style="margin-top:26px"><a class="btn fill" href="#">Buy direct</a><a class="btn out" href="#">About the book</a></div>
-   <p class="small" style="margin-top:14px"><a class="textlink" href="#">Also on Amazon</a></p>
-  </div>
- </div></section>
-
- <section class="blk alt"><div class="wrap">
-  <div class="sec-head center"><div class="eyebrow">Fact or fiction?</div><h2>The Queens and their powers are imagined. The history that shaped them is real.</h2></div>
-  <div class="grid3">
-   <div class="card"><span class="badge real">REAL</span><h3>Drapetomania, 1851</h3><p>A doctor's "diagnosis" that called the wish to escape slavery a disease of the mind.</p></div>
-   <div class="card"><span class="badge real">REAL</span><h3>Church Creek, Maryland</h3><p>Home ground of Harriet Tubman, in Dorchester County, where the story begins.</p></div>
-   <div class="card"><span class="badge imag">IMAGINED</span><h3>The three crowned Queens</h3><p>Abigail, Glenda Faye and Brenda Jean, and the powers of weather, earthquake and animals.</p></div>
-  </div>
-  <p class="center" style="margin-top:30px"><a class="textlink" href="#">Discover the real history, chapter by chapter →</a></p>
- </div></section>
- <div class="strip"><div class="wrap"><b>Rooted in real history:</b><span>Drapetomania, 1851</span><span>Church Creek, Maryland</span><span>Harriet Tubman</span><span>The Underground Railroad</span><span>Edmonia Lewis</span><span>Fort Sumter, 1861</span></div></div>
-
- <section class="blk queensband"><div class="wrap">
-  <div class="sec-head"><div class="eyebrow">Meet the Queens</div><h2>Three Queens. Three powers. One fight for freedom.</h2></div>
-  <div class="grid3">
-   <div class="card queen g"><div class="art panel p-left"><img src="assets/site-panel-left.jpg" alt="Cover panel art"></div><p class="panelcap homecap"><span class="ph">[Confirm which panel shows which Queen]</span></p><div class="body"><div class="role">Queen of the weather</div><h3>Abigail Dodson</h3><p>Storm, wind and sky answer to her.</p></div></div>
-   <div class="card queen a"><div class="art panel p-middle"><img src="assets/site-panel-middle.jpg" alt="Cover panel art"></div><p class="panelcap homecap"><span class="ph">[Confirm which panel shows which Queen]</span></p><div class="body"><div class="role">Queen of the earthquake</div><h3>Glenda Faye Watkins</h3><p>She moves the ground and calls up the lava.</p></div></div>
-   <div class="card queen s"><div class="art panel p-right"><img src="assets/site-panel-right.jpg" alt="Cover panel art"></div><p class="panelcap homecap"><span class="ph">[Confirm which panel shows which Queen]</span></p><div class="body"><div class="role">Queen of the animals</div><h3>Brenda Jean Watkins</h3><p>Every creature that walks or flies answers her call.</p></div></div>
-  </div>
- </div></section>
- <section class="blk alt"><div class="wrap">
-  <div class="sec-head center"><div class="eyebrow">Join The Queens Circle</div><h2>Which Queen is yours?</h2><p class="lead" style="margin-top:12px">Which Queen speaks to you? Pick yours and we'll send her character card, free. You'll also get the bonus pack, the monthly history newsletter, and be first to hear about Book 2.</p></div>
-  <div class="formbox">
-   <div class="picker">
-    <div class="pick g"><input type="radio" name="q1" id="q1a" checked><label for="q1a"><span class="dot"></span><div><b>Abigail</b><span>Weather</span></div></label></div>
-    <div class="pick a"><input type="radio" name="q1" id="q1b"><label for="q1b"><span class="dot"></span><div><b>Glenda Faye</b><span>Earthquake</span></div></label></div>
-    <div class="pick s"><input type="radio" name="q1" id="q1c"><label for="q1c"><span class="dot"></span><div><b>Brenda Jean</b><span>Animals</span></div></label></div>
+  <div class="meet-inline">
+   <img class="meet-thumb" src="assets/charles-portrait.jpg" alt="Charles L. Beasley">
+   <div>
+    <div class="eyebrow">Meet Charles</div>
+    <h2>Meet Charles L. Beasley</h2>
+    <p class="lead"><span class="ph">[2–3 sentence intro from Charles's bio, once he sends it]</span></p>
+    <p><a class="textlink" href="../about/?from=light">About Charles</a></p>
    </div>
-   <div class="fields two"><div><label class="f">First name</label><input placeholder="First name"></div><div><label class="f">Email</label><input placeholder="you@example.com"></div></div>
-   <p style="margin-top:20px"><a class="btn fill block" href="#">Send my Queen's card</a></p>
-   <p class="small center" style="margin-top:14px">No spam. Unsubscribe anytime.</p>
   </div>
  </div></section>
 
- <section class="blk schol"><div class="wrap scholwrap">
+ <section class="blk booksec" id="book">
+  <div class="darkband bookfeature"><div class="wrap bookshow">
+   <div class="bookshow-cover"><div class="realcover"><img src="assets/book-cover-updated.jpg" alt="Book cover"></div><p class="panelcap"><span class="ph">[Confirm which panel shows which Queen]</span></p></div>
+   <div>
+    <div class="eyebrow">The Book · Book 1 of 3</div>
+    <h2>The Queens of Drapetomania: The Quest for the Crowns</h2>
+    <p class="lead">Three enslaved girls are crowned with the powers of weather, earthquake and the animal kingdom, and lead the boldest rebellion America never saw coming. A fantasy adventure built on real history.</p>
+   </div>
+  </div></div>
+  <div class="bookbuy"><div class="wrap">
+   <div class="center buyhead"><div class="eyebrow">Buy direct</div></div>
+   <div class="direct">
+   <div class="card prod"><div class="art qa-s" style="height:150px;margin-bottom:12px"><em>Paperback photo</em></div><h3>Paperback</h3><div class="price"><span class="ph">[price]</span></div><a class="btn out sm block" style="margin-top:14px" href="#">Buy the paperback</a></div>
+   <div class="card prod feat"><span class="ribbon">Signed</span><div class="art qa-a" style="height:150px;margin-bottom:12px"><em>Signed book photo</em></div><h3>Signed copy</h3><div class="price"><span class="ph">[price]</span></div><a class="btn fill sm block" style="margin-top:14px" href="#">Get a signed copy</a></div>
+   <div class="card prod"><div class="art qa-g" style="height:150px;margin-bottom:12px"><em>Bundle photo</em></div><h3>Signed copy + Queens character card set</h3><div class="price"><span class="ph">[price]</span></div><a class="btn out sm block" style="margin-top:14px" href="#">Get the bundle</a></div>
+  </div>
+   <p class="small center amazon"><a class="textlink" href="#">Also on Amazon</a></p>
+   <p class="center mission-line">When you buy direct, you support Charles's $1,500 scholarship essay contest and help bring Black history to readers everywhere.</p>
+   <p class="center bookpaths"><a class="textlink" href="../queens/?from=light">Meet the Queens</a><span class="dot" aria-hidden="true">&middot;</span><a class="textlink" href="../history/?from=light">The Real History</a></p>
+  </div></div>
+ </section>
+
+
+ <section class="blk schol" id="scholarship"><div class="wrap scholwrap">
   <div class="schol-badge"><span>$1,500</span><small>Scholarship</small></div>
   <div>
    <div class="eyebrow">Scholarship</div>
@@ -482,7 +416,7 @@ img.logocrest{width:76px;height:26px}
     <li>Deadline: <span class="ph">[Contest deadline]</span></li>
     <li>How winners are chosen: <span class="ph">[How winners are chosen]</span></li>
    </ul>
-   <div class="row"><a class="btn fill" href="#">Scholarship details</a><a class="btn out" href="#">Share with your students</a></div>
+   <div class="row"><a class="btn fill" href="../scholarship/?from=light">Scholarship details</a><a class="btn out" href="#scholarship">Share with your students</a></div>
   </div>
  </div></section>
 
@@ -518,51 +452,31 @@ img.logocrest{width:76px;height:26px}
    </article>
   </div>
   <p class="center approve"><span class="ph">[Placeholder events: Charles to add dates, venues and times]</span></p>
-  <p class="center evfoot">Want Charles at your event? <a class="textlink" href="#speaking">Invite him to speak</a> &nbsp;&middot;&nbsp; <a class="textlink" href="#">See all events</a></p>
- </div></section>
-
- <section class="blk alt" id="speaking"><div class="wrap">
-  <div class="sec-head center"><div class="eyebrow">Speaking &amp; engagements</div><h2>Bring Charles, and our history, to your school, store or community</h2><p class="lead" style="margin-top:12px">Charles speaks with schools, high school students, Black-owned bookstores, churches, libraries and book clubs, sharing the history behind the book and his passion for bringing Black history to everyone, in a way people remember.</p></div>
-  <div class="grid3">
-   <div class="card"><div class="num">Virtual</div><h3>Free 30-minute virtual visit</h3><p>One episode of Story and History live, plus Q&amp;A with Charles.</p></div>
-   <div class="card"><div class="num">In person</div><h3>In-person visit</h3><p>Schools, bookstores, churches, libraries and community events. Charles is willing to travel.</p></div>
-   <div class="card"><div class="num">Groups</div><h3>Book clubs</h3><p>A discussion guide and a visit from Charles, in person or virtual.</p></div>
+  <div class="invitebar" id="invite">
+   <div>
+    <div class="eyebrow">Speaking &amp; events</div>
+    <p>Bring Charles, and our history, to your school, store or community.</p>
+   </div>
+   <a class="btn fill" href="../speaking/?from=light">Invite Charles to speak</a>
   </div>
-  <div class="row center-row" style="margin-top:34px"><a class="btn fill" href="#">Request a visit</a><a class="btn out" href="#events">See upcoming events</a></div>
  </div></section>
 
- <section class="blk"><div class="wrap news">
+ <section class="b2 signup" id="newsletter"><div class="wrap">
   <div>
-   <div class="eyebrow">Monthly history newsletter</div>
+   <div class="pill">Newsletter &amp; Book 2</div>
    <h2>A piece of our history, every month</h2>
-   <p class="lead" style="margin-top:16px">Stay close to our history all year long. Each month, Charles shares something from history, along with news about the scholarship, upcoming events and Book 2.</p>
+   <p class="tag2">Be first to read Book 2</p>
+   <p class="signup-note">Stay close to our history all year long. Each month, Charles shares something from history, along with news about the scholarship, upcoming events and Book 2.</p>
    <div class="chips" style="margin-top:20px"><span class="chip">What "drapetomania" really was</span><span class="chip">Harriet Tubman's Dorchester County roots</span><span class="chip">The Black church as a hidden network</span></div>
+   <p class="questline">The quest continues, and the story of our history goes on.</p>
+   <ul class="ticks"><li>Early release access</li><li>A sneak peek chapter</li><li>First shot at signed pre-orders</li></ul>
+   <p class="small" style="font-size:16px"><span class="ph">[Book 2 title]</span> · <span class="ph">[Expected release]</span></p>
   </div>
-  <div class="formcard2">
-   <div class="fields"><div><label class="f">First name</label><input placeholder="First name"></div><div><label class="f">Email</label><input placeholder="you@example.com"></div></div>
-   <p style="margin-top:20px"><a class="btn fill block" href="#">Send me the history</a></p>
+  <div class="formcard"><div class="fields"><div><label class="f">First name</label><input placeholder="First name"></div><div><label class="f">Email</label><input placeholder="you@example.com"></div><div><label class="f">Mobile (optional)</label><input placeholder="(555) 555-5555"></div></div>
+   <p style="margin-top:20px"><a class="btn fill block" href="#newsletter">Send me the history</a></p>
    <p class="small center" style="margin-top:12px">No spam. Unsubscribe anytime.</p>
   </div>
  </div></section>
-
- <section class="blk alt"><div class="wrap">
-  <div class="sec-head center"><div class="eyebrow">Buy direct</div><h2>Get your copy straight from Charles</h2><p class="lead" style="margin-top:12px">Order straight from the author. Signed copies available. Every copy is a chance to pass our history on.</p></div>
-  <div class="direct">
-   <div class="card prod"><div class="art qa-s" style="height:150px;margin-bottom:12px"><em>Paperback photo</em></div><h3>Paperback</h3><div class="price"><span class="ph">[price]</span></div><a class="btn out sm block" style="margin-top:14px" href="#">Buy the paperback</a></div>
-   <div class="card prod feat"><span class="ribbon">Signed</span><div class="art qa-a" style="height:150px;margin-bottom:12px"><em>Signed book photo</em></div><h3>Signed copy</h3><div class="price"><span class="ph">[price]</span></div><a class="btn fill sm block" style="margin-top:14px" href="#">Get a signed copy</a></div>
-   <div class="card prod"><div class="art qa-g" style="height:150px;margin-bottom:12px"><em>Bundle photo</em></div><h3>Signed copy + Queens character card set</h3><div class="price"><span class="ph">[price]</span></div><a class="btn out sm block" style="margin-top:14px" href="#">Get the bundle</a></div>
-  </div>
-  <p class="center mission-line" style="margin-top:30px">When you buy direct, you support Charles's $1,500 scholarship essay contest and help bring Black history to readers everywhere. Your purchase helps the next generation discover our history.</p>
-  <p class="small center" style="margin-top:12px">Also on Amazon</p>
- </div></section>
-
- <div class="b2"><div class="wrap">
-  <div><div class="pill">Book 2 · Early access</div><h2>Be first to read Book 2</h2><p class="tag2">The quest continues, and the story of our history goes on.</p>
-   <ul class="ticks"><li>Early release access</li><li>A sneak peek chapter</li><li>First shot at signed pre-orders</li></ul>
-   <p class="small" style="font-size:16px"><span class="ph">[Book 2 title]</span> · <span class="ph">[Expected release]</span></p></div>
-  <div class="formcard"><div class="fields"><div><label class="f">First name</label><input placeholder="First name"></div><div><label class="f">Email</label><input placeholder="you@example.com"></div><div><label class="f">Mobile (optional)</label><input placeholder="(555) 555-5555"></div></div>
-   <p style="margin-top:20px"><a class="btn fill block" href="#">Put me on the list</a></p></div>
- </div></div>
 
  <footer><div class="wrap"><div><div class="logo" style="margin-bottom:12px"><img class="logocrest" src="assets/site-crest-flourish-light.png" alt=""><span class="logotext"><span class="logoname">The Sankofa Connection</span><span class="logoby">with Charles L. Beasley</span><span class="logotag">How our history reconnects our community.</span></span></div><p class="small">Book 1 of 3 · Charles L. Beasley</p><p class="small" style="margin-top:8px;font-style:italic">Keeping our history alive, together.</p><p class="small" style="margin-top:14px">Book 2 early access</p><div class="mini"><input placeholder="Your email"><a class="btn fill sm" href="#">Join</a></div></div><div><h4>EXPLORE</h4><ul><li>The Mission</li><li>The Book</li><li>Meet the Queens</li><li>The Real History</li><li>Scholarship</li></ul></div><div><h4>CONNECT</h4><ul><li>Speaking &amp; Events</li><li>Schools &amp; Book Clubs</li><li>Monthly History Newsletter</li><li>Queens Circle</li><li>Also on Amazon</li></ul></div><div class="fine">thesankofaconnection.com &nbsp;·&nbsp; The Sankofa Connection with Charles L. Beasley &nbsp;·&nbsp; The Queens of Drapetomania, Book 1 of 3 &nbsp;·&nbsp; Privacy &nbsp;·&nbsp; Terms</div></div></footer>
 </main>
@@ -674,7 +588,7 @@ input:focus,select:focus{outline-color:#A8791F}
 .hero.mhero{background:linear-gradient(180deg,#FFFDF9 0%,#FBF7F0 60%,#F6EEDF 100%)}
 
 /* Dark accent band 1: the book feature */
-section.blk.darkband{background:linear-gradient(135deg,#2E2318 0%,#2A2018 55%,#241B13 100%);border-top:3px solid #C9A24A;border-bottom:3px solid #C9A24A}
+section.blk.darkband,.bookfeature{background:linear-gradient(135deg,#2E2318 0%,#2A2018 55%,#241B13 100%);border-top:3px solid #C9A24A;border-bottom:3px solid #C9A24A}
 .darkband h1,.darkband h2,.darkband h3,.darkband h4,.darkband .bookhead{color:var(--ondark)}
 .darkband .lead{color:var(--ondark-mute)}
 .darkband .eyebrow{color:var(--goldlight)}
@@ -955,5 +869,50 @@ footer .logo .logoby{font-size:14px}
 <style id="sankofa-nav-height">
 @media(max-width:900px){.nav .wrap{height:auto!important;min-height:72px;padding-top:8px!important;padding-bottom:8px!important}.nav .logo{overflow:visible!important}}
 </style>
+
+<style id="home-8">
+/* Eight-section homepage: tight mission, combined bands */
+html{overflow-x:clip}
+.missionv2 .mv2-mission{margin-top:0!important;padding-top:0!important;border-top:0!important}
+.mission-cta{margin:36px auto 0;font-size:18px}
+.meet-inline{display:grid;grid-template-columns:112px 1fr;gap:22px;align-items:center;margin:36px auto 0;max-width:860px}
+.meet-inline h2{font-size:clamp(26px,3vw,34px);margin:0 0 8px}
+.meet-inline .lead{margin:0 0 12px}
+.meet-thumb{width:112px;height:140px;object-fit:cover;object-position:50% 15%;border-radius:12px;border:3px solid #D9B25E;display:block}
+.booksec.blk{padding:0!important;border-top:0!important}
+.bookfeature{padding:84px 0}
+.bookbuy{padding:64px 0 80px;background:var(--bg2)}
+.bookbuy .buyhead{margin-bottom:8px}
+.bookbuy .direct{margin-top:8px}
+.bookbuy .amazon{margin-top:18px}
+.bookbuy .mission-line{margin-top:26px;max-width:760px;margin-left:auto;margin-right:auto}
+.bookpaths{margin-top:18px;font-size:18px}
+.bookpaths .dot{margin:0 8px;color:var(--goldtext,#7A5410)}
+.invitebar{display:flex;align-items:center;justify-content:space-between;gap:22px;margin:28px auto 0;padding:22px 26px;border-radius:16px;background:var(--bg3);border:1px solid var(--line);box-shadow:0 8px 22px rgba(70,48,20,.08)}
+.invitebar .eyebrow{margin-bottom:0}
+.invitebar p{margin:6px 0 0;font-size:20px;font-weight:700;line-height:1.35;color:var(--cream);max-width:640px}
+.b2.signup{padding:72px 0}
+.b2.signup h2 + p.tag2{font:700 26px/1.3 var(--serif);text-transform:none;letter-spacing:0;margin:0 0 14px}
+.signup-note{font-size:18px;line-height:1.6;margin:0 0 16px;max-width:640px}
+.questline{margin:18px 0 12px;font-size:18px;line-height:1.5}
+.b2.signup .ticks{margin:0 0 16px}
+section[id],.invitebar{scroll-margin-top:12px}
+@media(max-width:800px){
+ .bookfeature{padding:56px 0}
+ .bookbuy{padding:48px 0 56px}
+ .invitebar{flex-direction:column;align-items:stretch;text-align:center}
+ .invitebar p{max-width:none}
+ .invitebar .btn{width:100%}
+}
+@media(max-width:640px){
+ .meet-inline{grid-template-columns:1fr;justify-items:center;text-align:center}
+}
+.tone-lively .meet-thumb{border-color:#0F5A57}
+.tone-lively .invitebar{border-top:5px solid #0F5A57}
+.tone-modern .meet-thumb{border:0;border-radius:20px;box-shadow:0 12px 28px rgba(14,27,44,.18)}
+.tone-modern .invitebar{border-radius:22px;box-shadow:0 10px 28px rgba(14,27,44,.08)}
+.tone-modern .bookpaths .dot{color:#C99A00}
+</style>
+
 </body>
 </html>

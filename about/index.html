@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>About Charles | The Sankofa Connection</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Inter:wght@400;600;700&family=Manrope:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#FBF7F0;color:#2B2118;font-family:"Source Sans 3",system-ui,sans-serif;font-size:18px;line-height:1.6}
+img{max-width:100%;height:auto;display:block}
+a{color:#7A5410}
+h1,h2,h3,h4{font-family:Cinzel,Georgia,serif;line-height:1.2;font-weight:700;margin:0}
+.banner{background:#efe3c8;color:#2a1f12;text-align:center;font-size:13px;font-weight:700;padding:6px 12px}
+.top{background:#FFFDF9;border-bottom:1px solid #E3D5BE}
+.top .bar{max-width:1100px;margin:0 auto;padding:16px 20px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.brand{display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit}
+.brand img{width:72px;height:26px;object-fit:contain}
+.brand b{display:block;font-family:Cinzel,Georgia,serif;font-size:16px;letter-spacing:.03em}
+.brand small{display:block;font-weight:600;font-size:13px;color:#54432F}
+.brand em{display:block;font-style:italic;font-size:12px;color:#7A5410;font-weight:600}
+.links{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.links a{text-decoration:none;font-weight:700;font-size:15px;color:#4A3A28}
+.links a[aria-current="page"]{color:#7A5410;text-decoration:underline;text-underline-offset:4px}
+.back{font-weight:700}
+main{max-width:1100px;margin:0 auto;padding:36px 20px 64px}
+.page h2{font-size:clamp(28px,4vw,40px);margin:8px 0 12px}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#7A5410;margin-bottom:8px}
+.center{text-align:center}
+.narrow{max-width:820px;margin-left:auto;margin-right:auto}
+.why-text,.hook p,.card p,.stat p{font-size:18px}
+.why-text{margin:14px 0}
+.pull-inline{font-weight:700}
+.ph{border:1px dashed #A8791F;background:#FBF1DC;color:#6B4A0E;border-radius:3px;padding:0 5px;font-style:normal}
+.approve{color:#54432F}
+.sankofa-note{font-style:italic;font-size:18px}
+.mission-big{font-size:clamp(28px,4vw,40px);margin:10px 0}
+.orn{display:none;align-items:center;justify-content:center;gap:10px;margin:8px auto 0}
+.orn b,.orn i{width:8px;height:8px;transform:rotate(45deg);display:block}
+.orn b{background:#0F5A57}.orn i{background:#B4472A}
+.statgrid,.grid3,.hooks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:22px}
+.stat,.card,.hook{background:#FFFDF9;border:1px solid #E3D5BE;border-radius:12px;padding:22px}
+.stat{text-align:center;border-top:4px solid #C9A24A}
+.statnum{font-family:Cinzel,Georgia,serif;font-size:56px;color:#7A5410;line-height:1}
+.stat p.src,.small{font-size:14px;color:#54432F}
+.hopes{margin-top:36px;background:#2A2018;color:#FBF6EC;border-radius:12px;padding:32px 28px}
+.hopes .stats-head,.hopes .eyebrow{color:#E3BA63}
+.hopelist{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:12px}
+.hopelist li{padding-left:28px;position:relative}
+.hopelist li::before{content:"";position:absolute;left:2px;top:.55em;width:10px;height:10px;background:#D9B25E;transform:rotate(45deg)}
+.hooks{margin-top:28px}
+.hook h4{margin:0 0 8px;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:#7A5410}
+.card h3{margin:8px 0}
+.badge{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;padding:3px 8px;border-radius:3px}
+.badge.real{background:#E3F1E8;color:#1F6B45}
+.badge.imag{background:#FBF1DC;color:#7A5410}
+.strip{margin-top:28px;padding:16px 18px;background:#F4EBDD;border-radius:10px}.strip .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
+.strip b{color:#7A5410}
+.queen{padding:0;overflow:hidden}.queen .body{padding:18px 20px 22px}.queen .art{border-radius:10px 10px 0 0;overflow:hidden;aspect-ratio:1/1;background:#eee}
+.queen .art img{width:100%;height:100%;object-fit:cover}
+.p-left img{object-position:50% 0}
+.p-middle img{object-position:50% 20%}
+.p-right img{object-position:50% 12%}
+.panelcap{text-align:center;font-size:14px;margin:8px 0}
+.role{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#7A5410}
+.formbox,.formcard{max-width:760px;margin:28px auto 0;background:#FFFDF9;border:1px solid #E3D5BE;border-radius:12px;padding:22px}
+.picker{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}
+.pick input{position:absolute;opacity:0}
+.pick label{display:block;border:1px solid #E3D5BE;border-radius:10px;padding:12px;text-align:center;cursor:pointer}
+.pick input:checked+label{border-color:#A8791F;background:#FBF1DC}
+.fields{display:grid;gap:12px}
+.fields.two{grid-template-columns:1fr 1fr}
+label.f{display:block;font-size:14px;font-weight:700;margin-bottom:4px}
+input{width:100%;padding:12px;border-radius:8px;border:1px solid #C9B48F;font:inherit}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:12px 18px;border-radius:6px;border:2px solid #A8791F}
+.btn.fill{background:#D9B25E;color:#2B2118}
+.btn.block{display:block;text-align:center}
+.gift{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px}
+.gift li{background:#FFFDF9;border:1px solid #E3D5BE;border-radius:8px;padding:12px 14px}
+.scholwrap{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:center}
+.schol-badge{width:180px;height:180px;border-radius:50%;border:3px solid #A8791F;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0 auto;background:#FFFDF9}
+.schol-badge span{font-family:Cinzel,Georgia,serif;font-size:42px;color:#7A5410}
+.about{display:grid;grid-template-columns:240px 1fr;gap:28px;align-items:center}
+.about img{width:100%;border-radius:16px;object-fit:cover;aspect-ratio:4/5;object-position:50% 15%}
+.about blockquote{margin:16px 0;padding:12px 16px;border-left:4px solid #A8791F;background:#FFFDF9}
+.speak-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}
+.speak-photos img{width:100%;height:180px;object-fit:cover;border-radius:12px}
+.num{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#7A5410}
+footer{background:#3A2C1E;color:#E2D6C2;padding:28px 20px}
+footer .bar{max-width:1100px;margin:0 auto}
+footer a{color:#E3BA63}
+@media(max-width:800px){
+ .statgrid,.grid3,.hooks,.picker,.fields.two,.scholwrap,.about,.speak-photos{grid-template-columns:1fr}
+ .schol-badge{width:150px;height:150px}
+}
+.from-lively .orn{display:flex}
+.from-lively .btn.fill{background:#0F5A57;color:#fff;border-color:#0F5A57}
+.from-lively .links a[aria-current="page"],.from-lively .eyebrow,.from-lively .statnum{color:#0F5A57}
+.from-lively .banner{background:#0F5A57;color:#FBF6EC}
+.from-modern{background:#fff;color:#0E1B2C;font-family:Inter,system-ui,sans-serif}
+.from-modern h1,.from-modern h2,.from-modern h3,.from-modern h4,.from-modern .brand b,.from-modern .statnum,.from-modern .schol-badge span{font-family:Manrope,Inter,sans-serif;text-transform:none;letter-spacing:-.02em}
+.from-modern .banner{background:#0E1B2C;color:#fff}
+.from-modern .top{background:#fff;border-bottom-color:#E4E6EB}
+.from-modern .links a{color:#33405A}
+.from-modern .links a[aria-current="page"],.from-modern a,.from-modern .eyebrow,.from-modern .statnum,.from-modern .role,.from-modern .num{color:#7A5A00}
+.from-modern .btn{border-radius:999px}
+.from-modern .btn.fill{background:#F5B700;color:#0E1B2C;border-color:#F5B700}
+.from-modern .card,.from-modern .stat,.from-modern .hook,.from-modern .formbox{border-color:#E4E6EB;border-radius:18px}
+.from-modern .hopes{background:#0E1B2C;color:#fff;border-radius:20px}
+.from-modern .hopes .eyebrow,.from-modern .hopes .stats-head{color:#F5B700}
+.from-modern .ph{background:#FFF4CC;color:#5C4400;border-color:#C99A00}
+.from-modern footer{background:#0E1B2C}
+</style>
+</head>
+<body>
+<div class="banner">Draft preview · Words are a draft for Charles to approve</div>
+<header class="top"><div class="bar">
+ <a class="brand js-home" href="../modern/"><img src="../modern/assets/site-crest-flourish-light.png" alt=""><span><b>The Sankofa Connection</b><small>with Charles L. Beasley</small><em>How our history reconnects our community.</em></span></a>
+ <nav class="links"><a class="js-keep" href="../mission/">The Mission</a><a class="js-keep" href="../queens/">Meet the Queens</a><a class="js-keep" href="../history/">The Real History</a><a class="js-keep" href="../scholarship/">Scholarship</a><a class="js-keep" href="../speaking/">Speaking &amp; Events</a><a class="js-keep" href="../about/" aria-current="page">About Charles</a><a class="js-home back" href="../modern/">Back to the homepage</a></nav>
+</div></header>
+<main class="page">
+    <div class="about narrow">
+      <img src="../modern/assets/charles-portrait.jpg" alt="Charles L. Beasley">
+      <div>
+        <div class="eyebrow">Meet Charles</div>
+        <h2>Meet Charles L. Beasley</h2>
+        <p><span class="ph">[2–3 sentence intro from Charles's bio, once he sends it]</span></p>
+        <p style="color:var(--mute);font-style:italic">Optional, from his "My Story": "Allow it to entertain, inspire, and educate you into a belief in yourself, your history, and your ancestors whose essence remain alive and well in you."</p>
+      </div>
+    </div>
+    </main>
+<footer><div class="bar">thesankofaconnection.com · The Sankofa Connection with Charles L. Beasley · <a href="../">Homepage mockups</a></div></footer>
+<script>
+(function(){
+  var from = new URLSearchParams(location.search).get('from') || '';
+  if (from !== 'modern' && from !== 'lively' && from !== 'light') from = '';
+  document.body.classList.add(from ? ('from-' + from) : 'from-light');
+  document.querySelectorAll('a.js-keep').forEach(function(a){
+    if (!from) return;
+    var url = new URL(a.getAttribute('href'), location.href);
+    url.searchParams.set('from', from);
+    a.setAttribute('href', url.pathname + url.search);
+  });
+  var home = from ? ('../' + from + '/') : '../';
+  document.querySelectorAll('a.js-home').forEach(function(a){ a.setAttribute('href', home); });
+  document.querySelectorAll('a.js-homehash').forEach(function(a){ a.setAttribute('href', home + '#events'); });
+})();
+</script>
+</body>
+</html>
