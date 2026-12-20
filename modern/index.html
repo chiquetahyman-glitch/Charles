@@ -263,6 +263,29 @@ img.logocrest{width:76px;height:26px}
 .mhero .puzzle-by{margin:8px 0 0;font-size:15px;font-weight:600;color:#0E1B2C;text-align:left}
 @media(max-width:860px){.mhero .puzzle-frame{max-width:440px}.mhero .wrap{display:flex;flex-direction:column}.mhero .puzzle-visual{order:-1;margin-bottom:24px}}
 </style>
+<style>
+.hero.mhero{background-color:#F9F9FB!important;background-image:
+ radial-gradient(ellipse at 78% 42%, rgba(245,183,0,.12), transparent 48%),
+ url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22120%22%20height%3D%22120%22%20viewBox%3D%220%200%20120%20120%22%3E%0A%3Cg%20fill%3D%22none%22%20stroke%3D%22%230E1B2C%22%20stroke-opacity%3D%220.16%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22%3E%0A%3Cpath%20d%3D%22M6%206%20H42%20C42%20-1%2054%20-1%2054%206%20H90%20V42%20C97%2042%2097%2054%2090%2054%20V90%20H54%20C54%2097%2042%2097%2042%2090%20H6%20V54%20C-1%2054%20-1%2042%206%2042%20Z%22/%3E%0A%3C/g%3E%0A%3Cg%20fill%3D%22%230E1B2C%22%20fill-opacity%3D%220.018%22%3E%0A%3Cpath%20d%3D%22M6%206%20H42%20C42%20-1%2054%20-1%2054%206%20H90%20V42%20C97%2042%2097%2054%2090%2054%20V90%20H54%20C54%2097%2042%2097%2042%2090%20H6%20V54%20C-1%2054%20-1%2042%206%2042%20Z%22/%3E%0A%3C/g%3E%0A%3C/svg%3E")!important;
+ background-size:100% 100%, 120px 120px!important}
+
+
+</style>
+<style>
+.meet-feature{background:#FFFFFF;padding-top:72px;padding-bottom:72px}
+.meet-feature-card{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:56px;align-items:center;max-width:920px;margin:0 auto;padding:40px 48px;background:#F5F5F7;border:1px solid rgba(14,27,44,.08);border-radius:28px;box-shadow:0 18px 44px rgba(14,27,44,.10)}
+.meet-feature-photo{border-radius:22px;overflow:hidden;box-shadow:0 20px 44px rgba(14,27,44,.20);background:#fff}
+.meet-feature-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%}
+.meet-feature-copy h2{margin:6px 0 16px;font-size:clamp(30px,3.6vw,42px);line-height:1.15;color:#0E1B2C}
+.meet-feature-copy .lead{margin:0 0 26px}
+.meet-feature-btn{display:inline-flex;align-items:center;gap:10px;font-size:17px}
+@media(max-width:760px){
+ .meet-feature{padding-top:48px;padding-bottom:48px}
+ .meet-feature-card{grid-template-columns:1fr;gap:28px;padding:28px 22px;text-align:center}
+ .meet-feature-photo{max-width:280px;margin:0 auto;width:100%}
+ .meet-feature-btn{width:100%;justify-content:center}
+}
+</style>
 </head>
 <body class="tone-modern">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -340,6 +363,20 @@ img.logocrest{width:76px;height:26px}
   <p class="center mission-cta"><a class="textlink" href="../mission/?from=modern">Read Charles's full story &amp; mission</a></p>
  </div></section>
 
+ <section class="blk meet-feature" id="meet-charles"><div class="wrap">
+  <div class="meet-feature-card">
+   <div class="meet-feature-photo">
+    <img src="assets/charles-portrait.jpg" alt="Charles L. Beasley" width="1000" height="1250">
+   </div>
+   <div class="meet-feature-copy">
+    <div class="eyebrow">Meet Charles</div>
+    <h2>Meet Charles L. Beasley</h2>
+    <p class="lead"><span class="ph">[2–3 sentence intro from Charles's bio, once he sends it]</span></p>
+    <a class="btn fill meet-feature-btn" href="../about/?from=modern">Learn More About Charles <span aria-hidden="true">&rarr;</span></a>
+   </div>
+  </div>
+ </div></section>
+
  <section class="blk community" id="community"><div class="wrap">
   <div class="center narrow com-head">
    <div class="eyebrow">In the community</div>
@@ -374,15 +411,6 @@ img.logocrest{width:76px;height:26px}
    </ul>
   </div>
 
-  <div class="meet-inline">
-   <img class="meet-thumb" src="assets/charles-portrait.jpg" alt="Charles L. Beasley">
-   <div>
-    <div class="eyebrow">Meet Charles</div>
-    <h2>Meet Charles L. Beasley</h2>
-    <p class="lead"><span class="ph">[2–3 sentence intro from Charles's bio, once he sends it]</span></p>
-    <p><a class="textlink" href="../about/?from=modern">About Charles</a></p>
-   </div>
-  </div>
  </div></section>
 
  <section class="blk booksec" id="book">
