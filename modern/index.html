@@ -260,7 +260,7 @@ img.logocrest{width:76px;height:26px}
 .mhero .puzzle-visual{display:flex;flex-direction:column;align-items:center;gap:12px}
 .mhero .puzzle-frame{margin:0;width:100%;max-width:560px;border-radius:5.5%;overflow:hidden;background:#f8ecde;box-shadow:0 18px 40px rgba(14,27,44,.16)}
 .mhero .puzzle-frame img{display:block;width:100%;height:auto}
-.mhero .puzzle-by{margin:8px 0 0;font-size:15px;font-weight:600;color:#0E1B2C;text-align:left}
+.mhero .puzzle-by{margin:8px 0 24px;font-size:15px;font-weight:600;color:#0E1B2C;text-align:left}
 @media(max-width:860px){.mhero .puzzle-frame{max-width:440px}.mhero .wrap{display:flex;flex-direction:column}.mhero .puzzle-visual{order:-1;margin-bottom:24px}}
 </style>
 <style>
@@ -324,9 +324,8 @@ img.logocrest{width:76px;height:26px}
    <h1>What happens if our Black history is lost to us?</h1>
    <p class="lead">Like millions of pieces to a puzzle, our history has been scattered and misplaced. I created The Sankofa Connection to begin to put the pieces of our community back together again.</p>
    <p class="puzzle-by">&mdash; Charles L. Beasley</p>
-   <p class="approve"><span class="ph">[For Charles to approve]</span></p>
    <div class="row"><a class="btn fill" href="#mission">Explore the Mission</a><a class="btn out" href="../about/?from=modern">Learn More About Charles</a></div>
-   <p class="small" style="margin-top:16px"><a class="textlink" href="#newsletter">Join the monthly history newsletter</a></p>
+   <p class="small hero-news" style="margin-top:16px;text-align:center"><a class="textlink" href="#newsletter">Join the monthly history newsletter</a></p>
   </div>
   <div class="hero-visual puzzle-visual">
    <figure class="puzzle-frame">
@@ -342,7 +341,6 @@ img.logocrest{width:76px;height:26px}
    <div class="fitcard"><div class="fitnum">02</div><h3>Teachers &amp; Schools</h3><p class="fitline">Bring history to life in your classroom, plus a $1,500 scholarship for your students</p><p>Give your students a story that makes history feel alive, the way one teacher once did for Charles.</p><div class="fitbtns"><a class="btn fill sm" href="../speaking/?from=modern">Invite Charles</a><a class="btn out sm" href="../scholarship/?from=modern">Scholarship</a></div></div>
    <div class="fitcard"><div class="fitnum">03</div><h3>Churches, Bookstores &amp; Community</h3><p class="fitline">Bring Charles and our history to your people</p><p>Bring Charles and our history to your community, and help keep it alive for the next generation.</p><div class="fitbtns"><a class="btn fill sm" href="#events">Book an event</a></div></div>
   </div>
-  <p class="center approve"><span class="ph">[For Charles to approve]</span></p>
  </div></section>
 
  <section class="blk alt missionv2" id="mission"><div class="wrap">
@@ -358,6 +356,7 @@ img.logocrest{width:76px;height:26px}
     <div class="stat"><div class="statnum">13%</div><p>of eighth-graders performed at or above the NAEP Proficient level in U.S. history in 2022.</p><p class="src">Source: The Nation's Report Card (NAEP), 2022 U.S. History Assessment</p></div>
     <div class="stat"><div class="statnum">8%</div><p>of high school seniors surveyed could identify slavery as the central cause of the Civil War.</p><p class="src">Source: Southern Poverty Law Center, Teaching Hard History (2018)</p></div>
     <div class="stat"><div class="statnum">43%</div><p>of Black adults who know at least a little about U.S. Black history say they learned everything or most of what they know from family and friends.</p><p class="src">Source: Pew Research Center, survey of Black adults (2021)</p></div>
+    <div class="stat"><div class="statnum statnum-wide">45 of 50</div><p>states have K&ndash;12 standards with only partial or non-existent coverage of Reconstruction, the era and constitutional amendments that shaped the country we live in today.</p><p class="src">Source: Zinn Education Project, Erasing the Black Freedom Struggle (2022)</p></div>
    </div>
   </div>
   <p class="center mission-cta"><a class="textlink" href="../mission/?from=modern">Read Charles's full story &amp; mission</a></p>
@@ -1177,7 +1176,12 @@ section.alt{background:#F5F5F7}
 .stats .stats-head,.stats-close{color:#FFFFFF!important}
 .stat{background:#14243A;border:0!important;border-radius:22px;box-shadow:none}
 .stat .statnum{color:var(--marigold)!important;font-family:var(--serif);font-weight:800;font-size:104px!important;letter-spacing:-.04em}
+.statgrid{grid-template-columns:repeat(2,1fr)!important}
+@media(max-width:900px){.statgrid{grid-template-columns:1fr!important}}
 .stat p,.stat .small{color:#DCE2EC}
+.stat p.src{color:#C5D0E0!important}
+.stat .statnum.statnum-wide{font-size:68px!important;line-height:1.1}
+@media(max-width:900px){.stat .statnum.statnum-wide{font-size:56px!important}}
 /* hopes: light gray card */
 .hopes{background:#F5F5F7!important;border:1px solid var(--line)!important;border-radius:24px!important;box-shadow:none!important}
 .hopes::before,.hopes::after{display:none!important}
